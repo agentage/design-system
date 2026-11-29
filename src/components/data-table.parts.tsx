@@ -1,6 +1,6 @@
 'use client';
 
-import * as React from 'react';
+import type * as React from 'react';
 import { type SortDirection } from '../lib/table-sort';
 import { cn } from '../lib/utils';
 import { dataTableHeadVariants } from './data-table.variants';
