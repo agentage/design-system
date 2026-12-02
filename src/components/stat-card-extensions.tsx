@@ -79,7 +79,7 @@ export const StatProgress = ({
   className,
   ...props
 }: StatProgressProps): React.JSX.Element => {
-  const fmt = format ?? ((n: number) => n.toLocaleString());
+  const fmt = format ?? ((n: number) => n.toLocaleString('en-US'));
   const pct = Math.min(100, (current / Math.max(target, 1)) * 100);
   return (
     <div className={cn('space-y-1', className)} data-slot="stat-progress" {...props}>
@@ -115,7 +115,7 @@ export const StatComparison = ({
   tone,
   ...props
 }: StatComparisonProps): React.JSX.Element => {
-  const fmt = format ?? ((n: number) => n.toLocaleString());
+  const fmt = format ?? ((n: number) => n.toLocaleString('en-US'));
   const delta = current - previous;
   const pct = previous === 0 ? 0 : (delta / previous) * 100;
   const up = delta >= 0;

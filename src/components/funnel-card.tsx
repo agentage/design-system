@@ -20,7 +20,7 @@ export interface FunnelCardProps extends React.HTMLAttributes<HTMLDivElement> {
 
 export const FunnelCard = React.forwardRef<HTMLDivElement, FunnelCardProps>(
   ({ title, stages, format, description, className, ...props }, ref) => {
-    const fmt = format ?? ((n: number) => n.toLocaleString());
+    const fmt = format ?? ((n: number) => n.toLocaleString('en-US'));
     const max = stages[0]?.value || 1;
     return (
       <div ref={ref} className={cn(CARD_BASE, className)} data-slot="funnel-card" {...props}>
