@@ -35,7 +35,7 @@ export const GaugeCard = React.forwardRef<HTMLDivElement, GaugeCardProps>(
     },
     ref
   ) => {
-    const fmt = format ?? ((n: number) => n.toLocaleString());
+    const fmt = format ?? ((n: number) => n.toLocaleString('en-US'));
     const clamped = Math.max(min, Math.min(max, value));
     const pct = (clamped - min) / Math.max(max - min, 1);
     const angle = -Math.PI + pct * Math.PI;

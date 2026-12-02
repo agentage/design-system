@@ -5,6 +5,8 @@
 services:
   showcase:
     image: ghcr.io/agentage/design-system/showcase:${IMAGE_TAG}
+    environment:
+      OTEL_SERVICE_NAME: agentage-ds
     cap_drop:
       - ALL
     networks:
